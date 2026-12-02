@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Markdown Focus Preview</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/assets/style.css">
+    <script defer src="/assets/vendor/marked.umd.js"></script>
+    <script defer src="/assets/vendor/purify.min.js"></script>
+    <script defer src="/assets/vendor/mermaid.min.js"></script>
+    <script defer src="/assets/app.js"></script>
+</head>
+<body>
+    <div class="layout">
+        <main class="document" aria-label="Markdown 预览">
+            <div class="document__topline">
+                <span class="document__brand">MARKDOWN FOCUS PREVIEW</span>
+                <span class="document__version">0.1</span>
+            </div>
+            <div class="document__filename" id="filename">正在打开文档…</div>
+            <article id="preview" class="markdown-body" aria-live="polite"></article>
+        </main>
+        <aside class="sidebar" aria-label="预览说明">
+            <div class="sidebar__heading">预览提示</div>
+            <p class="sidebar__text">切回此页面时，自动检查并更新内容。</p>
+            <p class="sidebar__text">也可以按 <kbd>F5</kbd> 手动刷新。</p>
+            <div id="status" class="sidebar__status" role="status">正在加载</div>
+        </aside>
+    </div>
+</body>
+</html>
