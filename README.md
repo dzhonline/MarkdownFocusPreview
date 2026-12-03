@@ -1,6 +1,6 @@
 # MarkdownFocusPreview
 
-版本：**0.1**
+版本：**0.1.1**
 
 适用于 Sublime Text 4 的本地 Markdown 网页预览插件。目标版本为 Build 4215，预览页面运行在浏览器中，支持常用 Markdown、表格、图片和 Mermaid 图表。
 
@@ -52,8 +52,8 @@
 | Mermaid | 12.4.1 | Mermaid 图表渲染 |
 | DOMPurify | 3.5.0 | 清理 Markdown 生成的 HTML |
 
-第三方依赖按各自附带的许可证使用。本项目自身的开源许可证尚未指定；正式公开发布前需要确定。
+本项目自身的源代码采用 MIT 许可证，详见 [LICENSE](LICENSE)。第三方依赖按各自附带的许可证使用。
 
 ## 计划发布到 Package Control
 
-目前尚未上架。后续可以将本目录作为仓库根目录发布，补充项目许可证、仓库地址和语义化版本标签，并在 Package Control 的登记信息中添加 `markdown`、`md`、`preview`、`mermaid` 标签。
+目前尚未上架。后续可以在 Package Control 的登记信息中添加 `markdown`、`md`、`preview`、`mermaid` 标签。
